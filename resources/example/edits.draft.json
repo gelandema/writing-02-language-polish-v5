@@ -1,0 +1,114 @@
+{
+  "format_version": "2.0",
+  "case_id": "synthetic-001",
+  "synthetic": true,
+  "source_sha256": "6204a769fba4326b642a5cc4fd4739adee598e8ec50c3bec15f7ee9447c6bc8e",
+  "polished_sha256": "da664e928468b23031875651b5a4810e3930013d3d41ef4dc4e7499832c56a24",
+  "alignment": "Deterministic block/sentence pairing; original/revised/location are generated evidence, not model-authored claims.",
+  "entries": [
+    {
+      "edit_id": "e0001",
+      "location": {
+        "source": {
+          "sentence_id": "b0001.s0001",
+          "start": 0,
+          "end": 27
+        },
+        "polished": {
+          "sentence_id": "b0001.s0001",
+          "start": 0,
+          "end": 27
+        }
+      },
+      "original": "# Synthetic methods excerpt",
+      "revised": "# Synthetic methods excerpt",
+      "type": "unchanged",
+      "reason": "Retained verbatim; no language edit required.",
+      "status": "unchanged",
+      "protection": {
+        "missing": [],
+        "added": []
+      }
+    },
+    {
+      "edit_id": "e0002",
+      "location": {
+        "source": {
+          "sentence_id": "b0002.s0001",
+          "start": 29,
+          "end": 92
+        },
+        "polished": {
+          "sentence_id": "b0002.s0001",
+          "start": 29,
+          "end": 92
+        }
+      },
+      "original": "Magnetic resonance imaging (MRI) was used to acquire 12 images.",
+      "revised": "Magnetic resonance imaging (MRI) was used to acquire 12 images.",
+      "type": "unchanged",
+      "reason": "Retained verbatim; no language edit required.",
+      "status": "unchanged",
+      "protection": {
+        "missing": [],
+        "added": []
+      }
+    },
+    {
+      "edit_id": "e0003",
+      "location": {
+        "source": {
+          "sentence_id": "b0002.s0002",
+          "start": 93,
+          "end": 140
+        },
+        "polished": {
+          "sentence_id": "b0002.s0002",
+          "start": 93,
+          "end": 147
+        }
+      },
+      "original": "The samples was analyzed with neural net model.",
+      "revised": "The samples were analyzed with a neural network model.",
+      "type": [],
+      "reason": "",
+      "status": "reason_needed",
+      "protection": {
+        "missing": [],
+        "added": []
+      }
+    },
+    {
+      "edit_id": "e0004",
+      "location": {
+        "source": {
+          "sentence_id": "b0002.s0003",
+          "start": 141,
+          "end": 241
+        },
+        "polished": {
+          "sentence_id": "b0002.s0003",
+          "start": 148,
+          "end": 248
+        }
+      },
+      "original": "The results suggest that the model may improve accuracy from 82.1% to 84.0% [1], as shown in Fig. 2.",
+      "revised": "The results suggest that the model may improve accuracy from 82.1% to 84.0% [1], as shown in Fig. 2.",
+      "type": "unchanged",
+      "reason": "Retained verbatim; no language edit required.",
+      "status": "unchanged",
+      "protection": {
+        "missing": [],
+        "added": []
+      }
+    }
+  ],
+  "summary": {
+    "sentence_pairs": 4,
+    "changed": 1,
+    "unchanged": 3,
+    "source_only": 0,
+    "polished_only": 0
+  },
+  "instructions_for_model": "For every changed pair, replace type with one or more allowed labels and supply a specific linguistic reason. Do not silently alter generated original/revised/location evidence."
+}

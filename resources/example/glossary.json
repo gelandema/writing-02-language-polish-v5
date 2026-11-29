@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "entries": [
+    {
+      "term_id": "t001",
+      "canonical": "neural network model",
+      "abbreviation": "",
+      "aliases": ["neural net model"],
+      "definition": "",
+      "source": "synthetic source, methods excerpt",
+      "note": "Synthetic terminology example only; not formal case output."
+    }
+  ]
+}

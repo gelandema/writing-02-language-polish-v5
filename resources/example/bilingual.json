@@ -1,0 +1,41 @@
+{
+  "synthetic": true,
+  "entries": [
+    {
+      "location": "b0001.s0001",
+      "source": "# Synthetic methods excerpt",
+      "polished": "# Synthetic methods excerpt",
+      "translation": "# 合成方法节选",
+      "back_translation": "# Synthetic methods excerpt",
+      "terminology_matches": [],
+      "notes": "Synthetic heading; Markdown marker retained."
+    },
+    {
+      "location": "b0002.s0001",
+      "source": "Magnetic resonance imaging (MRI) was used to acquire 12 images.",
+      "polished": "Magnetic resonance imaging (MRI) was used to acquire 12 images.",
+      "translation": "采用磁共振成像（MRI）采集了12幅图像。",
+      "back_translation": "Magnetic resonance imaging (MRI) was used to acquire 12 images.",
+      "terminology_matches": [],
+      "notes": "Synthetic example; the number and abbreviation are retained."
+    },
+    {
+      "location": "b0002.s0002",
+      "source": "The samples was analyzed with neural net model.",
+      "polished": "The samples were analyzed with a neural network model.",
+      "translation": "使用神经网络模型分析了这些样本。",
+      "back_translation": "The samples were analyzed with a neural network model.",
+      "terminology_matches": [{"source_term": "neural net model", "target_term": "神经网络模型", "term_id": "t001"}],
+      "notes": "Synthetic example of agreement, article and terminology edits."
+    },
+    {
+      "location": "b0002.s0003",
+      "source": "The results suggest that the model may improve accuracy from 82.1% to 84.0% [1], as shown in Fig. 2.",
+      "polished": "The results suggest that the model may improve accuracy from 82.1% to 84.0% [1], as shown in Fig. 2.",
+      "translation": "结果提示，该模型可能将准确率从82.1%提高到84.0%[1]，如图2所示。",
+      "back_translation": "The results suggest that the model may improve accuracy from 82.1% to 84.0% [1], as shown in Fig. 2.",
+      "terminology_matches": [],
+      "notes": "Synthetic example; hedges, numbers, citation and figure reference are retained."
+    }
+  ]
+}

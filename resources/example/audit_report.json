@@ -1,0 +1,52 @@
+{
+  "format_version": "2.0",
+  "case_id": "synthetic-001",
+  "synthetic": true,
+  "source_sha256": "6204a769fba4326b642a5cc4fd4739adee598e8ec50c3bec15f7ee9447c6bc8e",
+  "polished_sha256": "da664e928468b23031875651b5a4810e3930013d3d41ef4dc4e7499832c56a24",
+  "main_artifacts": {
+    "polished_exists": true,
+    "result_exists": true
+  },
+  "checks": {
+    "structure": {
+      "source_heading_count": 1,
+      "polished_heading_count": 1,
+      "source_sentence_count": 4,
+      "polished_sentence_count": 4,
+      "changed_pair_count": 1,
+      "issues": []
+    },
+    "ledger": {
+      "issues": [],
+      "protected_pair_count": 0,
+      "protected_pairs": []
+    },
+    "terminology": {
+      "issues": []
+    },
+    "abbreviations": {
+      "definition_count": 1,
+      "issues": []
+    },
+    "bilingual": {
+      "required": true,
+      "provided": true,
+      "issues": [],
+      "scope": "structure and exact source/polished coverage only; translation meaning needs source-based model/human review",
+      "entry_count": 4
+    }
+  },
+  "issue_count": 0,
+  "issues": [],
+  "status": "mechanical_checks_completed",
+  "manual_review_required": [
+    "complete requested-section coverage",
+    "grammar/syntax/collocation quality",
+    "genre/register fit",
+    "domain terminology suitability",
+    "semantic fidelity and hedging",
+    "translation and back-translation meaning when applicable"
+  ],
+  "limitations": "Heuristic diff and audits only. A flag is a review prompt, not an automatic rejection; no flag is not proof of language quality, factual correctness, or complete semantic preservation."
+}

@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "case_id": "synthetic-001",
+  "status": "complete",
+  "polished_text_path": "polished.md",
+  "edits_path": "edits.json",
+  "glossary_path": "glossary.json",
+  "bilingual_path": "bilingual.json",
+  "audit_report_path": "audit_report.json",
+  "sources": ["source.md (synthetic methods excerpt)"],
+  "change_summary": "Corrected subject-verb agreement and a missing article; standardized one term.",
+  "uncertainty": [],
+  "limitations": ["Synthetic interface example, not an official case or a language-quality score."]
+}

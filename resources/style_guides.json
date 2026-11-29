@@ -1,0 +1,50 @@
+{
+  "format_version": "2.0",
+  "purpose": "Reusable prompts for model review; task-specific instructions always take precedence. This is not an automatic scorer.",
+  "genres": {
+    "abstract": {
+      "preferred": " concise, information-dense, explicit subjects and verbs; preserve the strength and scope of reported findings",
+      "avoid": "new background, promotional claims, expanded conclusions, deleted limitations or hedges"
+    },
+    "introduction": {
+      "preferred": "balanced attribution, cautious research-gap statements, natural logical connections",
+      "avoid": "stronger relations between cited works, unsupported novelty, rhetorical exaggeration"
+    },
+    "methods": {
+      "preferred": "precise procedures, consistent tense and agents, established domain terminology",
+      "avoid": "changed conditions or units, gratuitous passive voice, newly invented steps"
+    },
+    "results": {
+      "preferred": "neutral reporting, clear comparison scopes, distinction between observations and interpretation",
+      "avoid": "causal upgrades, altered numerical precision, changed comparison direction"
+    },
+    "discussion": {
+      "preferred": "interpretation together with limitations, calibrated speculation and uncertainty",
+      "avoid": "deleted hedges, speculation presented as established fact, causal language for associations"
+    },
+    "review": {
+      "preferred": "clear attribution, balanced synthesis, consistent terminology across sources",
+      "avoid": "changed citation attribution, unsupported assessment of source quality"
+    },
+    "grant_or_proposal": {
+      "preferred": "specific objectives, feasible plans, calibrated expected contributions",
+      "avoid": "guaranteed results, inflated innovation, unsupported promises"
+    },
+    "reviewer_response_or_letter": {
+      "preferred": "polite, direct, specific and professionally bounded responses",
+      "avoid": "excessive deference, confrontation, changes to the substantive answer"
+    },
+    "unspecified": {
+      "preferred": "only objective grammar, syntax, collocation and punctuation corrections",
+      "avoid": "register rewriting, embellishment, restructuring or translation without authorization"
+    }
+  },
+  "minimal_edit_priority": [
+    "Retain an already correct sentence unchanged.",
+    "Correct inflection, agreement, articles, prepositions or punctuation locally.",
+    "Repair word order, modifier attachment or collocation with the smallest sufficient span.",
+    "Split or join sentences only when necessary to remove an actual syntactic defect and preserve all information.",
+    "Use terminology and register edits only when consistent with the task and the established source meaning."
+  ],
+  "reason_pattern": "Name the observed language problem, state the relevant rule or target convention, and explain why the edit is sufficient without changing the claim."
+}

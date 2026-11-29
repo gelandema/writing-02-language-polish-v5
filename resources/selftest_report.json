@@ -1,0 +1,127 @@
+{
+  "synthetic": true,
+  "test_framework": "Python stdlib; real subprocess CLI execution",
+  "test_count": 6,
+  "passed": 6,
+  "failed": 0,
+  "overall_passed": true,
+  "tests": [
+    {
+      "name": "positive_complete_two_pass",
+      "synthetic": true,
+      "passed": true,
+      "details": {
+        "first_pass_expected_reason_flags": true,
+        "second_pass_status": "mechanical_checks_completed",
+        "changed_pairs": 1,
+        "bilingual_entries": 4,
+        "main_artifact_unchanged": true,
+        "cli": [
+          {
+            "returncode": 0,
+            "stdout": "{\"status\": \"review_required\", \"issue_count\": 2, \"changed_pairs\": 1, \"edits_draft\": \"<path>\\\\edits.draft.json\", \"report\": \"<path>\\\\audit_report.json\"}",
+            "stderr": ""
+          },
+          {
+            "returncode": 0,
+            "stdout": "{\"status\": \"mechanical_checks_completed\", \"issue_count\": 0, \"changed_pairs\": 1, \"edits_draft\": \"<path>\\\\edits.draft.json\", \"report\": \"<path>\\\\audit_report.json\"}",
+            "stderr": ""
+          }
+        ]
+      }
+    },
+    {
+      "name": "positive_unchanged",
+      "synthetic": true,
+      "passed": true,
+      "details": {
+        "status": "mechanical_checks_completed",
+        "unchanged_ledger_supported": true,
+        "cli": {
+          "returncode": 0,
+          "stdout": "{\"status\": \"mechanical_checks_completed\", \"issue_count\": 0, \"changed_pairs\": 0, \"edits_draft\": \"<path>\\\\edits.draft.json\", \"report\": \"<path>\\\\audit_report.json\"}",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "negative_preservation_terminology_abbreviation_deletion",
+      "synthetic": true,
+      "passed": true,
+      "details": {
+        "status": "review_required",
+        "expected_issue_types": [
+          "content_deleted_review",
+          "nonpreferred_alias_remaining",
+          "protected_tokens_changed",
+          "source_heading_not_exactly_preserved",
+          "source_sentence_missing_from_polished",
+          "specific_reason_required",
+          "used_before_definition"
+        ],
+        "issue_count": 22,
+        "protected_pairs": 2,
+        "main_artifacts_preserved": true,
+        "cli": {
+          "returncode": 0,
+          "stdout": "{\"status\": \"review_required\", \"issue_count\": 22, \"changed_pairs\": 6, \"edits_draft\": \"<path>\\\\edits.draft.json\", \"report\": \"<path>\\\\audit_report.json\"}",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "negative_bilingual_required",
+      "synthetic": true,
+      "passed": true,
+      "details": {
+        "status": "review_required",
+        "missing_bilingual_detected": true,
+        "cli": {
+          "returncode": 0,
+          "stdout": "{\"status\": \"review_required\", \"issue_count\": 1, \"changed_pairs\": 0, \"edits_draft\": \"<path>\\\\edits.draft.json\", \"report\": \"<path>\\\\audit_report.json\"}",
+          "stderr": ""
+        }
+      }
+    },
+    {
+      "name": "positive_harbor_contract_roundtrip",
+      "synthetic": true,
+      "passed": true,
+      "details": {
+        "contract_complete": true,
+        "artifact_count": 4,
+        "cli": [
+          {
+            "returncode": 0,
+            "stdout": "{\"case_id\": \"synthetic-harbor-roundtrip\", \"contract_fields\": [\"polished_text_path\", \"edits_path\", \"audit_report_path\"], \"input_count\": 2}",
+            "stderr": ""
+          },
+          {
+            "returncode": 0,
+            "stdout": "{\"status\": \"mechanical_checks_completed\", \"issue_count\": 0, \"changed_pairs\": 0, \"edits_draft\": \"<path>\\\\edits.draft.json\", \"report\": \"<path>\\\\audit_report.json\"}",
+            "stderr": ""
+          },
+          {
+            "returncode": 0,
+            "stdout": "{\"case_id\": \"synthetic-harbor-roundtrip\", \"contract_complete\": true, \"unresolved\": [], \"artifact_count\": 4}",
+            "stderr": ""
+          }
+        ]
+      }
+    },
+    {
+      "name": "harbor_contract_positive_and_negative",
+      "synthetic": true,
+      "passed": true,
+      "details": {
+        "adapter_selftest_passed": true,
+        "cli": {
+          "returncode": 0,
+          "stdout": "{\"case_id\": \"synthetic\", \"contract_fields\": [\"report_path\", \"missing_field\"], \"input_count\": 2}\n{\"case_id\": \"synthetic\", \"contract_complete\": false, \"unresolved\": [\"missing_field\"], \"artifact_count\": 4}\nHARBOR CASE SELFTEST PASS: inspect, artifact binding, null/partial, mismatch rejection",
+          "stderr": ""
+        }
+      }
+    }
+  ],
+  "scope": "Mechanical regression tests only; not benchmark scores or scientific/language-quality certification."
+}
